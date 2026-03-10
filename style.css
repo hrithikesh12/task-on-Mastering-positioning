@@ -85,3 +85,9 @@ html,body{
     left: 43%;
     bottom: 23%;
 }
+#hrx{
+    text-align: center;
+    font-family: 'Times New Roman', Times, serif;
+    font-style: italic;
+    font-display: block;
+}
